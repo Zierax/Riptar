@@ -1,0 +1,9 @@
+# Build artifacts
+bench_riptar
+public_test
+*.o
+*.exe
+
+# Python cache
+__pycache__/
+
